@@ -90,37 +90,26 @@
   <div class="section">
     <h2>About Me</h2>
     <p><strong>Yang Huang (黃揚)</strong> is currently an Assistant Professor in the Department of Business Administration at National Chung Hsing University. He received his Ph.D. in Information Management from National Yang Ming Chiao Tung University in 2024. Prior to joining NCHU, he served as a Postdoctoral Researcher at National Yang Ming Chiao Tung University and as a Visiting Researcher in the Department of Computer Science at the University of Manchester. His research interests include recommendation systems, machine unlearning, and applied machine learning, with a particular focus on deep learning-based personalized recommendation and privacy-preserving AI.</p>
-    <div style="position: relative; margin-top: 24px;">
+    <div id="carousel-wrap" style="position: relative; margin-top: 24px; display: none;">
       <div id="carousel" style="overflow: hidden; border-radius: 12px; background: #111;">
-        <div id="carousel-track" style="display: flex; transition: transform 0.4s ease;">
-          <div style="min-width: 100%; display: flex; align-items: center; justify-content: center; height: 420px;"><img src="images/Activities/1.jpg" alt="Activity 1" style="max-width: 100%; max-height: 420px; object-fit: contain;"></div>
-          <div style="min-width: 100%; display: flex; align-items: center; justify-content: center; height: 420px;"><img src="images/Activities/2.jpg" alt="Activity 2" style="max-width: 100%; max-height: 420px; object-fit: contain;"></div>
-          <div style="min-width: 100%; display: flex; align-items: center; justify-content: center; height: 420px;"><img src="images/Activities/3.jpg" alt="Activity 3" style="max-width: 100%; max-height: 420px; object-fit: contain;"></div>
-          <div style="min-width: 100%; display: flex; align-items: center; justify-content: center; height: 420px;"><img src="images/Activities/4.jpg" alt="Activity 4" style="max-width: 100%; max-height: 420px; object-fit: contain;"></div>
-          <div style="min-width: 100%; display: flex; align-items: center; justify-content: center; height: 420px;"><img src="images/Activities/5.jpg" alt="Activity 5" style="max-width: 100%; max-height: 420px; object-fit: contain;"></div>
-          <div style="min-width: 100%; display: flex; align-items: center; justify-content: center; height: 420px;"><img src="images/Activities/6.jpg" alt="Activity 6" style="max-width: 100%; max-height: 420px; object-fit: contain;"></div>
-        </div>
+        <div id="carousel-track" style="display: flex; transition: transform 0.4s ease;"></div>
       </div>
-      <button onclick="moveCarousel(-1)" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.45); border: none; color: white; width: 40px; height: 40px; border-radius: 50%; font-size: 18px; cursor: pointer; display: flex; align-items: center; justify-content: center;">&#8249;</button>
-      <button onclick="moveCarousel(1)" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.45); border: none; color: white; width: 40px; height: 40px; border-radius: 50%; font-size: 18px; cursor: pointer; display: flex; align-items: center; justify-content: center;">&#8250;</button>
-      <div id="carousel-dots" style="position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px;">
-        <span onclick="goToSlide(0)" style="width: 8px; height: 8px; border-radius: 50%; background: white; opacity: 1; cursor: pointer; display: block;"></span>
-        <span onclick="goToSlide(1)" style="width: 8px; height: 8px; border-radius: 50%; background: white; opacity: 0.45; cursor: pointer; display: block;"></span>
-        <span onclick="goToSlide(2)" style="width: 8px; height: 8px; border-radius: 50%; background: white; opacity: 0.45; cursor: pointer; display: block;"></span>
-        <span onclick="goToSlide(3)" style="width: 8px; height: 8px; border-radius: 50%; background: white; opacity: 0.45; cursor: pointer; display: block;"></span>
-        <span onclick="goToSlide(4)" style="width: 8px; height: 8px; border-radius: 50%; background: white; opacity: 0.45; cursor: pointer; display: block;"></span>
-        <span onclick="goToSlide(5)" style="width: 8px; height: 8px; border-radius: 50%; background: white; opacity: 0.45; cursor: pointer; display: block;"></span>
-      </div>
+      <button id="carousel-prev" onclick="moveCarousel(-1)" aria-label="Previous" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.45); border: none; color: white; width: 40px; height: 40px; border-radius: 50%; font-size: 18px; cursor: pointer; display: flex; align-items: center; justify-content: center;">&#8249;</button>
+      <button id="carousel-next" onclick="moveCarousel(1)" aria-label="Next" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.45); border: none; color: white; width: 40px; height: 40px; border-radius: 50%; font-size: 18px; cursor: pointer; display: flex; align-items: center; justify-content: center;">&#8250;</button>
+      <div id="carousel-dots" style="position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px;"></div>
     </div>
   </div>
 
   <script>
     let current = 0;
-    const total = 6;
+    let total = 0;
+    const MAX_PHOTOS = 50;
+
     function updateCarousel() {
       document.getElementById('carousel-track').style.transform = 'translateX(-' + (current * 100) + '%)';
-      const dots = document.querySelectorAll('#carousel-dots span');
-      dots.forEach((d, i) => d.style.opacity = i === current ? '1' : '0.45');
+      document.querySelectorAll('#carousel-dots span').forEach(function (d, i) {
+        d.style.opacity = i === current ? '1' : '0.45';
+      });
     }
     function moveCarousel(dir) {
       current = (current + dir + total) % total;
@@ -130,6 +119,40 @@
       current = i;
       updateCarousel();
     }
+    function addSlide(n) {
+      var idx = total;
+      var slide = document.createElement('div');
+      slide.style.cssText = 'min-width: 100%; display: flex; align-items: center; justify-content: center; height: 420px;';
+      var img = document.createElement('img');
+      img.src = 'images/Activities/' + n + '.jpg';
+      img.alt = 'Activity ' + (idx + 1);
+      img.style.cssText = 'max-width: 100%; max-height: 420px; object-fit: contain;';
+      slide.appendChild(img);
+      document.getElementById('carousel-track').appendChild(slide);
+      var dot = document.createElement('span');
+      dot.style.cssText = 'width: 8px; height: 8px; border-radius: 50%; background: white; cursor: pointer; display: block; opacity: ' + (idx === 0 ? '1' : '0.45') + ';';
+      dot.onclick = function () { goToSlide(idx); };
+      document.getElementById('carousel-dots').appendChild(dot);
+      total = idx + 1;
+    }
+    // 0.jpg is optional and, if present, is shown first. Then 1.jpg, 2.jpg, ... until one is missing.
+    function loadPhotos(n) {
+      if (n > MAX_PHOTOS) { finishCarousel(); return; }
+      var probe = new Image();
+      probe.onload = function () { addSlide(n); loadPhotos(n + 1); };
+      probe.onerror = function () { if (n === 0) { loadPhotos(1); } else { finishCarousel(); } };
+      probe.src = 'images/Activities/' + n + '.jpg';
+    }
+    function finishCarousel() {
+      if (total === 0) return;
+      document.getElementById('carousel-wrap').style.display = 'block';
+      if (total === 1) {
+        document.getElementById('carousel-prev').style.display = 'none';
+        document.getElementById('carousel-next').style.display = 'none';
+        document.getElementById('carousel-dots').style.display = 'none';
+      }
+    }
+    loadPhotos(0);
   </script>
 
   <div class="section" id="photo-before-research">

@@ -104,3 +104,12 @@ nav { padding: 0; height: 60px; border-bottom: 1px solid var(--border); backgrou
 
   .recruit-box { padding: 20px; }
 }
+
+/* Language switch */
+.lang-switch { display: flex; margin-left: 12px; border: 1px solid var(--border); border-radius: 20px; overflow: hidden; align-self: center; }
+.lang-switch button { border: 0; background: transparent; font: inherit; font-size: 12px; line-height: 1; padding: 6px 11px; cursor: pointer; color: var(--text-muted); transition: background 0.15s, color 0.15s; }
+.lang-switch button:hover { background: var(--bg-soft); color: var(--text); }
+.lang-switch button.active { background: var(--green); color: #fff; }
+html[lang="en"] .zh-only { display: none; }
+html:not([lang="en"]) .en-only { display: none; }
+@media (max-width: 480px) { .lang-switch { margin-left: 4px; } }

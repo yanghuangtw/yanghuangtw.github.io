@@ -34,232 +34,192 @@
   ]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="style.css">
-<style>
-  .edu-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 14px;
-  }
-  .edu-logo {
-    width: 52px;
-    height: 52px;
-    object-fit: contain;
-    flex-shrink: 0;
-    margin-top: 2px;
-  }
-  .edu-content {
-    flex: 1;
-  }
-</style>
 </head>
 <body>
 <nav>
   <div class="nav-inner">
-    <a class="nav-name" href="index.html">Yang Huang</a>
+    <a class="nav-name" href="#top" data-en="Yang Huang">黃揚 Yang Huang</a>
     <div class="nav-links">
-      <a href="index.html" class="active" data-en="Home">首頁</a>
-      <a href="publications.html" data-en="Publications">學術著作</a>
-      <a href="teaching.html" data-en="Teaching">教學</a>
-      <a href="students.html" data-en="Students">學生</a>
-      <div class="lang-switch" role="group" aria-label="Language"><button type="button" data-lang="zh">中</button><button type="button" data-lang="en">EN</button></div>
+      <a href="#about" data-en="About">關於我</a>
+      <a href="#research" data-en="Research">研究</a>
+      <a href="#publications" data-en="Publications">學術著作</a>
+      <a href="#students" data-en="Students">學生</a>
+      <button type="button" class="lang-toggle" aria-label="Switch language"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span class="lang-label">English</span></button>
     </div>
   </div>
 </nav>
 
-<div class="container">
-  <div class="hero-card">
-    <div style="display: flex; align-items: flex-start; gap: 24px; flex: 1;">
-      <img class="avatar" src="images/photo.JPG" alt="Yang Huang" onerror="this.style.display='none'" style="flex-shrink: 0;">
-      <div class="hero-text" style="flex: 1;">
-        <h1>Yang Huang 黃揚</h1>
-        <p class="role" data-en="Assistant Professor">助理教授</p>
-        <p class="role" data-en="Department of Business Administration">企業管理學系</p>
-        <p class="role" data-en="National Chung Hsing University">國立中興大學</p>
-        <p class="email">✉ <a href="mailto:yanghuang@dragon.nchu.edu.tw">yanghuang@dragon.nchu.edu.tw</a></p>
-        <p class="email">📍 <span data-en="Rm. 634, Social Sciences and Management Building, 145 Xingda Rd., South Dist., Taichung City 402, Taiwan">402台中市南區興大路145號 社管大樓634</span></p>
-      </div>
+<main class="wrap" id="top">
+
+  <header class="hero">
+    <div>
+      <h1 data-en="Yang Huang">黃揚</h1>
+      <div class="en" data-en="黃揚">YANG HUANG</div>
+      <p data-en="Assistant Professor">助理教授</p>
+      <p data-en="Department of Business Administration<br>National Chung Hsing University">國立中興大學 企業管理學系</p>
+      <p><a href="mailto:yanghuang@dragon.nchu.edu.tw">yanghuang@dragon.nchu.edu.tw</a></p>
+      <p class="addr" data-en="Rm. 634, Social Sciences and Management Building, 145 Xingda Rd., South Dist., Taichung City 402, Taiwan">402台中市南區興大路145號 社管大樓634</p>
     </div>
-    <div style="flex-shrink: 0; width: 220px; border-left: 1px solid var(--border); padding-left: 28px;">
-      <div style="font-size: 12px; font-weight: 600; color: var(--green); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 12px;" data-en="News">最新消息</div>
-      <div style="max-height: 200px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding-right: 4px;">
-        <div style="font-size: 12.5px; color: var(--text-muted); line-height: 1.6;"><span style="color: var(--green); font-weight: 500; display: block; margin-bottom: 2px;">2026.10</span><span data-en="Congratulations to Ph.D. student Ya-Ting Wu on being awarded the Ministry of Education Ph.D. Scholarship for 2026 (ROC Year 115).">恭喜吳雅婷博士生榮獲教育部 115 年度博士生獎學金。</span></div>
-      </div>
+    <img class="portrait" src="images/photo.JPG" alt="Yang Huang" onerror="this.style.display='none'">
+  </header>
+
+  <section class="sec" id="news">
+    <h2 class="sl" data-en="News">最新消息</h2>
+    <div class="news">
+      <div class="nw"><i>2026.10</i><span data-en="Congratulations to Ph.D. student Ya-Ting Wu on being awarded the Ministry of Education Ph.D. Scholarship for 2026 (ROC Year 115).">恭喜吳雅婷博士生榮獲教育部 115 年度博士生獎學金。</span></div>
     </div>
-  </div>
+  </section>
 
-  <div class="section">
-    <h2 data-en="About Me">關於我</h2>
-    <p data-en="<strong>Yang Huang (黃揚)</strong> is currently an Assistant Professor in the Department of Business Administration at National Chung Hsing University. He received his Ph.D. in Information Management from National Yang Ming Chiao Tung University in 2024. Prior to joining NCHU, he served as a Postdoctoral Researcher at National Yang Ming Chiao Tung University and as a Visiting Researcher in the Department of Computer Science at the University of Manchester. His research interests include recommendation systems, machine unlearning, and applied machine learning, with a particular focus on deep learning-based personalized recommendation and privacy-preserving AI."><strong>黃揚（Yang Huang）</strong>現任國立中興大學企業管理學系助理教授。2024 年取得國立陽明交通大學資訊管理博士學位。加入中興大學之前，曾於國立陽明交通大學擔任博士後研究員，並於英國曼徹斯特大學電腦科學系擔任訪問學者。研究興趣包含推薦系統、機器遺忘與應用機器學習，特別專注於以深度學習為基礎的個人化推薦與隱私保護人工智慧。</p>
-    <div id="carousel-wrap" style="position: relative; margin-top: 24px; display: none;">
-      <div id="carousel" style="overflow: hidden; border-radius: 12px; background: #111;">
-        <div id="carousel-track" style="display: flex; transition: transform 0.4s ease;"></div>
+  <section class="sec" id="about">
+    <h2 class="sl" data-en="About">關於我</h2>
+    <p data-en="I am an Assistant Professor in the Department of Business Administration at National Chung Hsing University. I received my Ph.D. in Information Management from National Yang Ming Chiao Tung University in 2024 and stayed on there as a postdoctoral researcher. During my Ph.D. I also spent time as a visiting researcher in the Department of Computer Science at the University of Manchester.">我是黃揚，目前在國立中興大學企業管理學系任教。2024 年在陽明交通大學取得資訊管理博士學位，畢業後留在學校擔任博士後研究員，博士班期間也曾到英國曼徹斯特大學電腦科學系訪問。</p>
+    <p data-en="My research covers recommendation systems, machine unlearning, and applied machine learning. I am especially interested in building personalized recommendation with deep learning while keeping users' privacy in mind.">我的研究主要有三個方向：推薦系統、機器遺忘，以及機器學習在實際問題上的應用。我特別關心的是，怎麼用深度學習做出更貼近使用者的推薦，同時顧到隱私。</p>
+
+    <div class="gal" id="gal" hidden>
+      <div class="stage" id="gal-stage" tabindex="0" aria-label="Photo gallery">
+        <button type="button" class="gnav prev" id="gal-prev" aria-label="Previous photo">&#8249;</button>
+        <img id="gal-img" alt="">
+        <button type="button" class="gnav next" id="gal-next" aria-label="Next photo">&#8250;</button>
+        <span class="gcount" id="gal-count"></span>
       </div>
-      <button id="carousel-prev" onclick="moveCarousel(-1)" aria-label="Previous" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.45); border: none; color: white; width: 40px; height: 40px; border-radius: 50%; font-size: 18px; cursor: pointer; display: flex; align-items: center; justify-content: center;">&#8249;</button>
-      <button id="carousel-next" onclick="moveCarousel(1)" aria-label="Next" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.45); border: none; color: white; width: 40px; height: 40px; border-radius: 50%; font-size: 18px; cursor: pointer; display: flex; align-items: center; justify-content: center;">&#8250;</button>
-      <div id="carousel-dots" style="position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px;"></div>
-    </div>
-  </div>
-
-  <script>
-    let current = 0;
-    let total = 0;
-    const MAX_PHOTOS = 50;
-
-    function updateCarousel() {
-      document.getElementById('carousel-track').style.transform = 'translateX(-' + (current * 100) + '%)';
-      document.querySelectorAll('#carousel-dots span').forEach(function (d, i) {
-        d.style.opacity = i === current ? '1' : '0.45';
-      });
-    }
-    function moveCarousel(dir) {
-      current = (current + dir + total) % total;
-      updateCarousel();
-    }
-    function goToSlide(i) {
-      current = i;
-      updateCarousel();
-    }
-    function addSlide(n) {
-      var idx = total;
-      var slide = document.createElement('div');
-      slide.style.cssText = 'min-width: 100%; display: flex; align-items: center; justify-content: center; height: 420px;';
-      var img = document.createElement('img');
-      img.src = 'images/Activities/' + n + '.jpg';
-      img.alt = 'Activity ' + (idx + 1);
-      img.style.cssText = 'max-width: 100%; max-height: 420px; object-fit: contain;';
-      slide.appendChild(img);
-      document.getElementById('carousel-track').appendChild(slide);
-      var dot = document.createElement('span');
-      dot.style.cssText = 'width: 8px; height: 8px; border-radius: 50%; background: white; cursor: pointer; display: block; opacity: ' + (idx === 0 ? '1' : '0.45') + ';';
-      dot.onclick = function () { goToSlide(idx); };
-      document.getElementById('carousel-dots').appendChild(dot);
-      total = idx + 1;
-    }
-    // 0.jpg is optional and, if present, is shown first. Then 1.jpg, 2.jpg, ... until one is missing.
-    function loadPhotos(n) {
-      if (n > MAX_PHOTOS) { finishCarousel(); return; }
-      var probe = new Image();
-      probe.onload = function () { addSlide(n); loadPhotos(n + 1); };
-      probe.onerror = function () { if (n === 0) { loadPhotos(1); } else { finishCarousel(); } };
-      probe.src = 'images/Activities/' + n + '.jpg';
-    }
-    function finishCarousel() {
-      if (total === 0) return;
-      document.getElementById('carousel-wrap').style.display = 'block';
-      if (total === 1) {
-        document.getElementById('carousel-prev').style.display = 'none';
-        document.getElementById('carousel-next').style.display = 'none';
-        document.getElementById('carousel-dots').style.display = 'none';
-      }
-    }
-    loadPhotos(0);
-  </script>
-
-  <div class="section" id="photo-before-research">
-    <h2 data-en="Research Interests">研究興趣</h2>
-    <ul class="research-list">
-      <li style="display: flex; gap: 18px; align-items: flex-start; padding: 20px 0 12px; border-bottom: 1px solid var(--border);">
-        <div style="width: 48px; height: 48px; border-radius: 10px; background: var(--green-light); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F6E56" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-        </div>
-        <div style="padding-top: 4px;" data-en="<strong>Recommendation Systems</strong> — I work on deep learning-based personalized recommendation across diverse domains, including games, music, news, hashtags, and short videos. My focus is on combining social and content signals to improve recommendation quality."><strong>推薦系統</strong> — 本人專注於以深度學習為基礎的個人化推薦，應用領域涵蓋遊戲、音樂、新聞、主題標籤（hashtag）與短影音，並著重結合社群與內容訊號以提升推薦品質。</div>
-      </li>
-      <li style="display: flex; gap: 18px; align-items: flex-start; padding: 20px 0 12px; border-bottom: 1px solid var(--border);">
-        <div style="width: 48px; height: 48px; border-radius: 10px; background: var(--green-light); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F6E56" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-        </div>
-        <div style="padding-top: 4px;" data-en="<strong>Machine Unlearning</strong> — My recent work explores recommendation unlearning, which allows trained models to selectively forget specific user data without the need for full retraining. This work touches on practical concerns such as privacy protection, the right to be forgotten, and responsible data governance in AI systems."><strong>機器遺忘</strong> — 近期研究聚焦於推薦系統遺忘（recommendation unlearning），讓已訓練完成的模型在不需完整重新訓練的情況下，選擇性遺忘特定使用者的資料；相關議題涉及隱私保護、被遺忘權，以及人工智慧系統中負責任的資料治理。</div>
-      </li>
-      <li style="display: flex; gap: 18px; align-items: flex-start; padding: 20px 0 12px;">
-        <div style="width: 48px; height: 48px; border-radius: 10px; background: var(--green-light); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F6E56" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-        </div>
-        <div style="padding-top: 4px;" data-en="<strong>Applied Machine Learning</strong> — I am interested in applying machine learning to real-world forecasting and prediction problems, with a particular focus on time series modeling and fault detection across domains such as energy, environment, and agriculture."><strong>機器學習與資料分析</strong> — 關注將機器學習應用於真實世界的預測問題，特別是時間序列建模與故障偵測，應用領域包含能源、環境與農業。</div>
-      </li>
-    </ul>
-  </div>
-
-  <div class="two-col">
-    <div class="section">
-      <h2 data-en="Education">學歷</h2>
-
-      <div class="edu-item">
-        <img class="edu-logo" src="images/logo-nycu.png" alt="NYCU">
-        <div class="edu-content">
-          <div class="degree" data-en="Ph.D. in Information Management">資訊管理博士</div>
-          <div class="school" data-en="National Yang Ming Chiao Tung University">國立陽明交通大學</div>
-          <div class="year">2018 – 2024</div>
-        </div>
-      </div>
-
-      <div class="edu-item">
-        <img class="edu-logo" src="images/logo-nycu.png" alt="NYCU">
-        <div class="edu-content">
-          <div class="degree" data-en="M.S. in Technology Management">科技管理碩士</div>
-          <div class="school" data-en="National Yang Ming Chiao Tung University">國立陽明交通大學</div>
-          <div class="year">2016 – 2018</div>
-        </div>
-      </div>
-
-      <div class="edu-item">
-        <img class="edu-logo" src="images/logo-nthu.png" alt="NTHU">
-        <div class="edu-content">
-          <div class="degree" data-en="B.S. in Power Mechanical Engineering">動力機械工程學士</div>
-          <div class="school" data-en="National Tsing Hua University">國立清華大學</div>
-          <div class="year">2012 – 2016</div>
-        </div>
-      </div>
+      <div class="thumbs" id="gal-thumbs"></div>
     </div>
 
-    <div class="section">
-      <h2 data-en="Experience">經歷</h2>
-
-      <div class="edu-item">
-        <img class="edu-logo" src="images/logo-nycu.png" alt="NYCU">
-        <div class="edu-content">
-          <div class="degree" data-en="Postdoctoral Researcher">博士後研究員</div>
-          <div class="school" data-en="Institute of Information Management, National Yang Ming Chiao Tung University">國立陽明交通大學資訊管理研究所</div>
-          <div class="year">2024/07 ~ 2025/01</div>
-        </div>
+    <div class="two">
+      <div>
+        <h3 class="sl2" data-en="Education">學歷</h3>
+        <div class="yr"><i>2018 ~ 2024</i><div><b data-en="Ph.D. in Information Management">資訊管理博士</b><span data-en="National Yang Ming Chiao Tung University">國立陽明交通大學</span></div></div>
+        <div class="yr"><i>2016 ~ 2018</i><div><b data-en="M.S. in Technology Management">科技管理碩士</b><span data-en="National Yang Ming Chiao Tung University">國立陽明交通大學</span></div></div>
+        <div class="yr"><i>2012 ~ 2016</i><div><b data-en="B.S. in Power Mechanical Engineering">動力機械工程學士</b><span data-en="National Tsing Hua University">國立清華大學</span></div></div>
       </div>
-
-      <div class="edu-item">
-        <img class="edu-logo" src="images/logo-manchester.png" alt="University of Manchester">
-        <div class="edu-content">
-          <div class="degree" data-en="Visiting Researcher">訪問學者</div>
-          <div class="school" data-en="Department of Computer Science, University of Manchester">英國曼徹斯特大學電腦科學系</div>
-          <div class="year">2022/12 ~ 2024/01</div>
-        </div>
-      </div>
-
-      <div class="edu-item">
-        <img class="edu-logo" src="images/logo-nou.png" alt="National Open University">
-        <div class="edu-content">
-          <div class="degree" data-en="Part-time Lecturer">兼任講師</div>
-          <div class="school" data-en="Department of Management and Information, National Open University">國立空中大學管理與資訊學系</div>
-          <div class="year">2019/01 ~ 2020/06</div>
-        </div>
+      <div>
+        <h3 class="sl2" data-en="Experience">經歷</h3>
+        <div class="yr"><i>2024.07 ~ 2025.01</i><div><b data-en="Postdoctoral Researcher">博士後研究員</b><span data-en="Institute of Information Management, National Yang Ming Chiao Tung University">國立陽明交通大學資訊管理研究所</span></div></div>
+        <div class="yr"><i>2022.12 ~ 2024.01</i><div><b data-en="Visiting Researcher">訪問學者</b><span data-en="Department of Computer Science, University of Manchester">英國曼徹斯特大學電腦科學系</span></div></div>
+        <div class="yr"><i>2019.01 ~ 2020.06</i><div><b data-en="Part-time Lecturer">兼任講師</b><span data-en="Department of Management and Information, National Open University">國立空中大學管理與資訊學系</span></div></div>
       </div>
     </div>
-  </div>
+  </section>
 
-  <div class="section">
-    <h2 data-en="Projects">研究計畫</h2>
-    <div class="edu-item">
-      <div class="edu-content">
-        <div class="degree" data-en="Research on Short Video Recommendation Based on Multi-level Contrastive Learning and Sequential Heterogeneous Modality-missing Awareness">基於多層次對比學習與序列異質模態缺失感知之短影片推薦系統研究</div>
-        <div class="year" data-en="National Science and Technology Council (NSTC) &nbsp;·&nbsp; 2025-10 – 2027-09">國家科學及技術委員會（國科會）&nbsp;·&nbsp; 2025-10 – 2027-09</div>
+  <section class="sec" id="research">
+    <h2 class="sl" data-en="Research">研究</h2>
+    <div class="ri"><b data-en="Recommendation Systems">推薦系統</b><span data-en="I use deep learning to build personalized recommenders for games, music, news, hashtags and short videos. A recurring question in my work is how to combine social signals with content features to make recommendations more accurate.">我用深度學習做個人化推薦，處理過的對象包括遊戲、音樂、新聞、hashtag 和短影音。我特別在意怎麼把社群關係和內容特徵一起用上，讓推薦更準。</span></div>
+    <div class="ri"><b data-en="Machine Unlearning">機器遺忘</b><span data-en="Once a model is trained, deleting a user's data should not mean retraining from scratch. My recent work on recommendation unlearning lets a model forget specific data without full retraining, which matters for privacy and the right to be forgotten.">模型訓練好之後，如果有使用者要求刪除自己的資料，總不能每次都從頭重練。我最近在研究推薦系統的遺忘（recommendation unlearning），目標是讓模型忘掉指定的資料，又不必整個重新訓練，和隱私保護、被遺忘權都有關。</span></div>
+    <div class="ri"><b data-en="Applied Machine Learning">機器學習與資料分析</b><span data-en="I also apply machine learning to real forecasting and prediction problems, mainly time series forecasting and fault detection in energy, environment and agriculture.">我也把機器學習用在實際的預測問題上，主要是時間序列預測和故障偵測，做過的領域有能源、環境和農業。</span></div>
+
+    <h3 class="sl2" style="margin-top:28px" data-en="Funded project">研究計畫</h3>
+    <div class="yr"><i>2025.10 ~ 2027.09</i><div><b data-en="Research on Short Video Recommendation Based on Multi-level Contrastive Learning and Sequential Heterogeneous Modality-missing Awareness">基於多層次對比學習與序列異質模態缺失感知之短影片推薦系統研究</b><span data-en="National Science and Technology Council (NSTC)">國家科學及技術委員會（國科會）</span></div></div>
+  </section>
+
+  <section class="sec" id="publications">
+    <h2 class="sl" data-en="Publications">學術著作</h2>
+    <p class="scholar"><a href="https://scholar.google.com/citations?user=jiFq088AAAAJ&amp;hl=zh-TW" target="_blank" rel="noopener" data-en="Google Scholar profile &#8250;">Google Scholar 個人頁面 &#8250;</a></p>
+    <ol class="pubs" id="pubs">
+        <li class="pub"><span class="pn">1</span><div><span class="pt">A Multimodal Graph-based Music Auto-tagging Framework: Integrating Social and Content Intelligence</span><span class="pa"><strong>Yang Huang</strong>, Duen-Ren Liu, Yi-Xuan Chen</span><span class="pv"><em>Information Technology and Management</em>, <span data-en="Apr 2026">2026 年 4 月</span> · <span data-en="Journal">期刊</span></span></div></li>
+        <li class="pub"><span class="pn">2</span><div><span class="pt">Collaborative Learning with Deep Attention Networks for Review-based Game Recommendations</span><span class="pa"><strong>Yang Huang</strong>, Duen-Ren Liu, Shu-Cheng Lin</span><span class="pv"><em>Journal of Information Science and Engineering</em>, <span data-en="Jan 2026">2026 年 1 月</span> · <span data-en="Journal">期刊</span></span></div></li>
+        <li class="pub"><span class="pn">3</span><div><span class="pt">Generative AI-Augmented Multimodal Graph Model with Parallel Contrastive Learning for Game Recommendation</span><span class="pa"><strong>Yang Huang</strong>, Duen-Ren Liu, Chi-Yun Chao</span><span class="pv"><em>Applied Intelligence</em>, <span data-en="Jan 2026">2026 年 1 月</span> · <span data-en="Journal">期刊</span></span></div></li>
+        <li class="pub"><span class="pn">4</span><div><span class="pt">Generative Adversarial Networks for Tag Recommendation based on Multimodal and Group Article Features</span><span class="pa">Duen-Ren Liu, Chin-Hui Lai, <strong>Yang Huang</strong>, Shu-Ting Chang</span><span class="pv"><em>Journal of Information Science and Engineering</em>, <span data-en="Sep 2025">2025 年 9 月</span> · <span data-en="Journal">期刊</span></span></div></li>
+        <li class="pub"><span class="pn">5</span><div><span class="pt">News recommendations based on collaborative topic modeling and collaborative filtering with generative adversarial networks</span><span class="pa">Duen-Ren Liu, <strong>Yang Huang</strong>, Jhen-Jie Jhao, Shin-Jye Lee</span><span class="pv"><em>Data Technologies and Applications</em>, <span data-en="Jan 2024">2024 年 1 月</span> · <span data-en="Journal">期刊</span></span></div></li>
+        <li class="pub pub-more"><span class="pn">6</span><div><span class="pt">Hybrid Generative Adversarial Networks for News Recommendation</span><span class="pa">Duen-Ren Liu, <strong>Yang Huang</strong>, Ching-Yi Tseng, Shin-Jye Lee</span><span class="pv"><em>Journal of Information Science &amp; Engineering</em>, <span data-en="Nov 2023">2023 年 11 月</span> · <span data-en="Journal">期刊</span></span></div></li>
+        <li class="pub pub-more"><span class="pn">7</span><div><span class="pt">Crowdfunding Prediction with Aspect-Based CNN and Generative Adversarial Networks</span><span class="pa">Shu-Ying Lin, <strong>Yang Huang</strong>, Yi-Fan Tai, Yu-Xuan Du</span><span class="pv"><em>International Conference on Artificial Intelligence (ICAI)</em>, <span data-en="Sep 2023">2023 年 9 月</span> · <span data-en="Conference">研討會</span></span></div></li>
+        <li class="pub pub-more"><span class="pn">8</span><div><span class="pt">Talent recommendation based on attentive deep neural network and implicit relationships of resumes</span><span class="pa"><strong>Yang Huang</strong>, Duen-Ren Liu, Shin-Jye Lee</span><span class="pv"><em>Information Processing &amp; Management</em>, <span data-en="Jul 2023">2023 年 7 月</span> · <span data-en="Journal">期刊</span></span></div></li>
+        <li class="pub pub-more"><span class="pn">9</span><div><span class="pt">Personalized Hashtag Recommendation Based on Hierarchical Users and Group Posts Co-Attention with Generative Adversarial Networks</span><span class="pa">Duen-Ren Liu, <strong>Yang Huang</strong>, Sheng-Wei Wu</span><span class="pv"><em>International Conference on Artificial Intelligence (ICAI)</em>, <span data-en="Jun 2023">2023 年 6 月</span> · <span data-en="Conference">研討會</span></span></div></li>
+        <li class="pub pub-more"><span class="pn">10</span><div><span class="pt">A boosting resampling method for regression based on a conditional variational autoencoder</span><span class="pa"><strong>Yang Huang</strong>, Duen-Ren Liu, Shin-Jye Lee, Chia-Hao Hsu, Yang-Guang Liu</span><span class="pv"><em>Information Sciences</em>, <span data-en="Apr 2022">2022 年 4 月</span> · <span data-en="Journal">期刊</span></span></div></li>
+        <li class="pub pub-more"><span class="pn">11</span><div><span class="pt">Air pollution forecasting based on attention-based LSTM neural network and ensemble learning</span><span class="pa">Duen-Ren Liu, Shin-Jye Lee, <strong>Yang Huang</strong>, Chien-Ju Chiu</span><span class="pv"><em>Expert Systems</em>, <span data-en="Dec 2019">2019 年 12 月</span> · <span data-en="Journal">期刊</span></span></div></li>
+        <li class="pub pub-more"><span class="pn">12</span><div><span class="pt">Motor Fault Detection and Feature Extraction Using RNN-Based Variational Autoencoder</span><span class="pa"><strong>Yang Huang</strong>, Chiun-Hsun Chen, Chi-Jui Huang</span><span class="pv"><em>IEEE Access</em>, <span data-en="Sep 2019">2019 年 9 月</span> · <span data-en="Journal">期刊</span></span></div></li>
+        <li class="pub pub-more"><span class="pn">13</span><div><span class="pt">應用機器學習與遞迴神經網路預測產業發展之未來—以甘藍菜價之預測為例</span><span class="pa"><strong>黃揚</strong>, 何無忌, 李岱穎, 蘇恆毅</span><span class="pv"><em>中華民國科技管理學會年會</em>, <span data-en="Dec 2017">2017 年 12 月</span> · <span data-en="Conference">研討會</span></span></div></li>
+        <li class="pub pub-more"><span class="pn">14</span><div><span class="pt">遞迴神經網路於單戶家庭電力耗能負載預測</span><span class="pa">何無忌, 林于翔, <strong>黃揚</strong>, 陳泓勳</span><span class="pv"><em>中華民國力學學會第四十一屆全國力學會議</em>, <span data-en="Nov 2017">2017 年 11 月</span> · <span data-en="Conference">研討會</span></span></div></li>
+    </ol>
+    <button type="button" class="more" id="pub-toggle" aria-expanded="false"><span class="m1" data-en="Show all 14">顯示全部 14 篇</span><span class="m2" data-en="Show fewer">收合</span></button>
+  </section>
+
+  <section class="sec" id="students">
+    <h2 class="sl" data-en="Students">學生</h2>
+    <p class="note" data-en="Master's applicants interested in joining the lab should take Machine Learning in the first semester of their first year.">請有興趣加入實驗室的碩士生務必於碩一上選修「機器學習」。</p>
+    <h3 class="sl2" data-en="Ph.D. students">博士生</h3>
+    <div class="grid">
+      <div class="st"><img class="sp" src="images/Students/2027/吳雅婷.jpg" alt="吳雅婷" loading="lazy" onerror="this.outerHTML='<div class=\'sp ph\'></div>'">
+        <div class="sn">吳雅婷</div>
+        <div class="sy">2027</div>
       </div>
     </div>
-  </div>
+    <h3 class="sl2" data-en="Master's students">碩士生</h3>
+    <div class="grid">
+      <div class="st"><img class="sp" src="images/Students/2026/陳中毅.jpg" alt="陳中毅" loading="lazy" onerror="this.outerHTML='<div class=\'sp ph\'></div>'">
+        <div class="sn">陳中毅</div>
+        <div class="sy">2026</div>
+      </div>
+      <div class="st"><img class="sp" src="images/Students/2026/顏湘晴.jpg" alt="顏湘晴" loading="lazy" onerror="this.outerHTML='<div class=\'sp ph\'></div>'">
+        <div class="sn">顏湘晴</div>
+        <div class="sy">2026</div>
+      </div>
+      <div class="st"><img class="sp" src="images/Students/2026/郭庭禎.jpg" alt="郭庭禎" loading="lazy" onerror="this.outerHTML='<div class=\'sp ph\'></div>'">
+        <div class="sn">郭庭禎</div>
+        <div class="sy">2026</div>
+      </div>
+      <div class="st"><img class="sp" src="images/Students/2026/呂厚葵.jpg" alt="呂厚葵" loading="lazy" onerror="this.outerHTML='<div class=\'sp ph\'></div>'">
+        <div class="sn">呂厚葵</div>
+        <div class="sy">2026</div>
+      </div>
+      <div class="st"><img class="sp" src="images/Students/2026/南舞良多瑛美.jpg" alt="南舞良多瑛美" loading="lazy" onerror="this.outerHTML='<div class=\'sp ph\'></div>'">
+        <div class="sn">南舞良多瑛美</div>
+        <div class="sy">2026</div>
+      </div>
+      <div class="st"><img class="sp" src="images/Students/2026/何宜儒.jpg" alt="何宜儒" loading="lazy" onerror="this.outerHTML='<div class=\'sp ph\'></div>'">
+        <div class="sn">何宜儒</div>
+        <div class="sy">2026</div>
+      </div>
+      <div class="st"><img class="sp" src="images/Students/2026/王弘旻.jpg" alt="王弘旻" loading="lazy" onerror="this.outerHTML='<div class=\'sp ph\'></div>'">
+        <div class="sn">王弘旻</div>
+        <div class="sy">2026</div>
+        <div class="sx" data-en="NYCU IM">交大資管所</div>
+        <div class="sx" data-en="Co-advised by Prof. Duen-Ren Liu">共同指導：劉敦仁老師</div>
+      </div>
+      <div class="st"><img class="sp" src="images/Students/2026/徐儀晨.jpg" alt="徐儀晨" loading="lazy" onerror="this.outerHTML='<div class=\'sp ph\'></div>'">
+        <div class="sn">徐儀晨</div>
+        <div class="sy">2026</div>
+        <div class="sx" data-en="NYCU IM">交大資管所</div>
+        <div class="sx" data-en="Co-advised by Prof. Duen-Ren Liu">共同指導：劉敦仁老師</div>
+      </div>
+    </div>
+    <h3 class="sl2" data-en="Alumni">畢業生</h3>
+    <div class="grid">
+      <div class="st"><img class="sp" src="images/Students/2025/吳震韋.jpg" alt="吳震韋" loading="lazy" onerror="this.outerHTML='<div class=\'sp ph\'></div>'">
+        <div class="sn">吳震韋</div>
+        <div class="sy" data-en="2025 · Master's">2025 · 碩士</div>
+        <div class="sth" data-en="Cryptocurrency Prediction Method Based on Volatility Indicator and Textual Analysis">基於波動指標與文字探勘之加密貨幣預測方法</div>
+      </div>
+      <div class="st"><img class="sp" src="images/Students/2025/徐偉育.jpg" alt="徐偉育" loading="lazy" onerror="this.outerHTML='<div class=\'sp ph\'></div>'">
+        <div class="sn">徐偉育</div>
+        <div class="sy" data-en="2025 · Master's">2025 · 碩士</div>
+        <div class="sx" data-en="NYCU IM">交大資管所</div>
+        <div class="sth" data-en="Short-Video Multimodal Sequential Recommendation under Missing-Modality Scenarios">模態缺失情境之短影片多模態序列推薦</div>
+        <div class="sx" data-en="Co-advised by Prof. Duen-Ren Liu">共同指導：劉敦仁老師</div>
+      </div>
+      <div class="st"><img class="sp" src="images/Students/2025/吳宛玲.jpg" alt="吳宛玲" loading="lazy" onerror="this.outerHTML='<div class=\'sp ph\'></div>'">
+        <div class="sn">吳宛玲</div>
+        <div class="sy" data-en="2025 · Master's">2025 · 碩士</div>
+        <div class="sth" data-en="A Deep Learning Model for Anime Recommendation Integrating Textual Information and User Behavior Preferences">融合文本資料與使用者行為偏好之動漫推薦深度學習模型</div>
+      </div>
+    </div>
+  </section>
+
+  <!--
+  Teaching is hidden for now. To bring it back: add a nav link to #teaching, paste a section like the one below, and give it the same markup as the other sections.
+  <section class="sec" id="teaching">
+    <h2 class="sl" data-en="Teaching">教學</h2>
+    <div class="ri"><b data-en="Introduction to Artificial Intelligence (Undergraduate, EMI)">人工智慧概論（大學部, EMI）</b><span data-en="An overview of AI concepts, algorithms, and applications including search, knowledge representation, machine learning, and natural language processing.">介紹人工智慧的基本概念、演算法與應用，內容涵蓋搜尋、知識表示、機器學習與自然語言處理。</span></div>
+    <div class="ri"><b data-en="Machine Learning (Master's)">機器學習（碩士班）</b><span data-en="Core algorithms and techniques in supervised, unsupervised, and reinforcement learning with hands-on programming assignments.">介紹監督式、非監督式與強化學習的核心演算法與技術，並搭配實作程式作業。</span></div>
+    <div class="ri"><b data-en="Database Management (Undergraduate and Master's)">資料庫管理（大學部與碩士班）</b><span data-en="Relational database design, SQL, transaction management, and an introduction to NoSQL systems.">涵蓋關聯式資料庫設計、SQL、交易管理，並介紹 NoSQL 系統。</span></div>
+  </section>
+  -->
+
+</main>
 
 
-</div>
-
-<div style="text-align: center; padding: 20px 0 40px;">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=yanghuangtw.github.io" alt="Visitors">
-</div>
 <script src="lang.js"></script>
+<script src="site.js"></script>
 </body>
 </html>

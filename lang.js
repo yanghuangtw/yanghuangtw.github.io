@@ -20,10 +20,10 @@
       if (el.dataset.zh === undefined) el.dataset.zh = el.innerHTML;
       el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.zh;
     });
-    document.querySelectorAll('.lang-switch button').forEach(function (b) {
-      var on = b.dataset.lang === lang;
-      b.classList.toggle('active', on);
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    document.querySelectorAll('.lang-toggle').forEach(function (b) {
+      var label = b.querySelector('.lang-label');
+      if (label) label.textContent = lang === 'en' ? '中文' : 'English';
+      b.setAttribute('aria-label', lang === 'en' ? '切換為中文' : 'Switch to English');
     });
   }
 
@@ -32,8 +32,12 @@
     apply(lang);
   }
 
-  document.querySelectorAll('.lang-switch button').forEach(function (b) {
-    b.addEventListener('click', function () { set(b.dataset.lang); });
+  var current = pick();
+  document.querySelectorAll('.lang-toggle').forEach(function (b) {
+    b.addEventListener('click', function () {
+      current = current === 'en' ? 'zh' : 'en';
+      set(current);
+    });
   });
-  apply(pick());
+  apply(current);
 })();

@@ -89,6 +89,7 @@ nav { position: sticky; top: 0; z-index: 50; background: rgba(251, 250, 246, 0.9
 
 /* students */
 .note { border-left: 2px solid var(--accent); padding-left: 14px; color: var(--muted); font-size: 14px; margin-bottom: 8px !important; }
+.must { background: rgba(31, 58, 95, 0.07); border-left: 3px solid var(--accent); padding: 8px 14px; font-weight: 600; color: var(--ink); font-size: 14.5px; margin-bottom: 10px !important; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 26px 20px; margin-top: 14px; }
 .st { font-size: 14px; line-height: 1.55; }
 .sp { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; display: block; margin-bottom: 8px; border: 1px solid var(--rule); background: #ece8dd; }

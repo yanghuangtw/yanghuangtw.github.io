@@ -47,7 +47,7 @@ nav { position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, 0.9
 .hero-news { border-left: 1px solid var(--rule); padding-left: 28px; }
 .hn-l { font-size: 15px; font-weight: 500; letter-spacing: 0.14em; color: var(--accent); margin-bottom: 10px; line-height: 1.5; }
 .hero-news .nw { grid-template-columns: 1fr; gap: 0; padding: 0 0 10px; }
-.news { max-height: 190px; overflow-y: auto; }
+.news { max-height: 300px; overflow-y: auto; }
 .nw { display: grid; grid-template-columns: 70px 1fr; gap: 6px; font-size: 14px; line-height: 1.75; padding: 3px 0; }
 .nw i { font-style: normal; color: var(--faint); }
 
